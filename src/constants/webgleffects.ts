@@ -4,6 +4,7 @@ import webglBlur from "../webgleffects/blur";
 import webglBlurVertical from "../webgleffects/blurVertical";
 import webglZoom from "../webgleffects/zoom";
 import webglDokaben from "../webgleffects/dokaben";
+import webglParrot from "../webgleffects/parrot";
 import webglWave from "../webgleffects/wave";
 import webglStrobo from "../webgleffects/strobo";
 import webglFocusLine from "../webgleffects/focusLine";
@@ -20,6 +21,7 @@ export default [
       { label: "縦もや", value: webglBlurVertical },
       { label: "Foil", value: webglFoil },
       { label: "カベドン", value: webglDokaben },
+      { label: "首回し", value: webglParrot },
       { label: "残像", value: webglZoom },
       { label: "ウェイヴ", value: webglWave },
       { label: "ストロボ", value: webglStrobo },
